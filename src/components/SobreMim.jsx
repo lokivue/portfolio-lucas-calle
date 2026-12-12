@@ -46,11 +46,8 @@ const habilidades = [
 
   // Next.js
   {
-    icon: (
-      <img src="./assets/nextjs-icon.png" alt="Next.js" className="w-6 h-6 sm:w-8 sm:h-8" />
-    ),
-    title: "Next.js",
-    description: "Desenvolvimento full-stack com React, SSR, SSG e roteamento baseado em arquivos.",
+    title: "TypeScript",
+    description: "Manipulação de tipos estáticos para maior segurança e robustez no desenvolvimento de aplicações.",
   },
 ]
 
