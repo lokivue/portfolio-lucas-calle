@@ -70,8 +70,8 @@ function Habilidades() {
 
         <article className="bg-zinc-950 border rounded-2xl border-zinc-700/30 text-left sm:text-justify p-6 sm:p-8 max-w-3xl transition-all duration-300 shadow-xl hover:shadow-2xl hover:scale-[1.01]">
           <p className="text-base sm:text-lg md:text-xl leading-relaxed text-zinc-300">
-            Sou desenvolvedor front-end freelancer
-            em formação, com experiência na criação de interfaces modernas e responsivas, com foco na experiência
+            Sou desenvolvedor front-end em formação, com 
+            experiência na criação de interfaces modernas e responsivas, com foco na experiência
             do usuário (UI/UX), e ofereço soluções para potencializar projetos.
           </p>
           <p className="text-base sm:text-lg md:text-xl leading-relaxed text-zinc-300 mt-4">
